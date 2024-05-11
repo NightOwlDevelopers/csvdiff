@@ -1,0 +1,23 @@
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "csvdiff"
+version = "0.7.4"
+readme = "README.md"
+description = "CSV Diffing CLI Tool"
+authors = ["Anmol Agarwal <aa577@expert.micro1.ai>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+[tool.poetry.scripts]
+csvdiff = "csvdiff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["diff_pkg"]
+
+[project.urls]
+Homepage = "https://github.com/NightOwlDevelopers/csvdiff"
+Repository = "https://github.com/NightOwlDevelopers/csvdiff"
